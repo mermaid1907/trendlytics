@@ -1,0 +1,21 @@
+$trendyol-orange: #f27a1a;
+$dark-bg: #1a1a1a;
+
+.dashboard {
+  background-color: $dark-bg;
+  color: white;
+  min-height: 100vh;
+  padding: 2rem;
+
+  header {
+    border-bottom: 2px solid $trendyol-orange;
+    margin-bottom: 2rem;
+    h1 { color: $trendyol-orange; }
+  }
+
+  .chart-container {
+    background: #2a2a2a;
+    padding: 1rem;
+    border-radius: 8px;
+  }
+}
